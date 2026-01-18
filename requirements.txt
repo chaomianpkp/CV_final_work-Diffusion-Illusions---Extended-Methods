@@ -14,4 +14,17 @@ transformers
 diffusers
 rp
 easydict
-oldest-supported-numpy
+
+transformers==4.32.1
+diffusers==0.21.0
+numpy<2.0
+huggingface-hub>=0.15.1,<0.17.0
+
+# 额外依赖（需要单独安装）
+# rp 库需要单独安装: pip install rp --upgrade
+
+# 注意（确实踩过的坑）：
+# 1. 即使使用此文件，也建议按照 依赖版本说明.md 中的顺序安装
+# 2. 先安装基础依赖，再固定核心依赖版本
+# 3. 使用 pip install -r requirements_fixed.txt 可能会遇到版本解析问题
+#    更好的做法是分步安装
